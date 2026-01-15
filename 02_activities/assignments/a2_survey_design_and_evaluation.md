@@ -40,30 +40,44 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+Understanding why the company has been experiencing a high turnover rate within the entry- and lower-level positions across many of the departments lately. 
+
+Understanding what actions to take to improve employee satisfaction.
+
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+target population: All employees within the entry- and lower-level positions
+
+sampling frame: The list of emails of all employees within the entry- and lower-level positions found on the HR system 
+
+sampling units: I plan to use the stratified sampling method so sample data is collected from every stratum (the division could be by type of position, by department, or by income-level, depending what works best for the context of the company). Each stratum will be a sampling unit.
+
+observational units: every employee who was sampled 
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. What is your name?
+
+2. Which department do you belong to?
+
+On a scale of 1 to 5:
+3. Please rate the healthiness of the company culture (1 being very unhealthy and 5 being very healthy).
+
+4. Please rate the your work-life balance (1 being very unbalanced and 5 being very balanced).
+
+5. Please rate how well you feel your work is recognized and appreciated (1 being never recognized or appreciated and 5 being always recognized and appreciated).
+
+6. Please rate how satisfied you are with your salary (1 being very unsatisfied and 5 being very satisfied).
+
+7. Please rate how satisfied you are with your benefits (1 being very unsatisfied and 5 being very satisfied).
+
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +85,83 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: 
+Stage 1: 
+-Stratified sampling with division at the province/census metropolitan area (CMA) level. 
+-Information is collected from one randomly selected household member aged 15 or older, while proxy responses are not permitted.
+
+Stage 2: 
+-The rejective sampling approach. 
+-Depending on if a respondent is classified as a volunteer, sub-sampling is carried out for selected respondents who are not volunteers. 
+-All respondents who are volunteers do a long interview. 
+-Respondents who are not volunteers are randomly divided into two groups to do a long or short interview.
+
+
+2. Sample size: 
+-A field sample of approximatively 50,000 units. 
+-Among these units, about 40,000 invitation letters to the electronic questionnaire were sent. 24,000 questionnaires were expected to be completed.
+
+
+3. Target population: 
+-All persons 15 years of age and older living in the ten provinces of Canada, excluding full-time (residing for more than six months) residents of institutions.
+
+
+4. Sampling frame: 
+-Landline and cellular telephone numbers selected from the Census and various administrative sources with Statistics Canada's dwelling frame. 
+-Groups of one or several telephone numbers associated with the same address (or single telephone number when a telephone number is not linked to any address). 
+-For the survey, a single eligible member of each sampled household is randomly selected.
+
+
+5. Survey mode(s): 
+-Phone (landline and cellular telephone) 
+-Eletronic questionnaire
+
+
+6. Timeline: 
+-Between 2018-09-04 and 2018-12-28
+
+
+7. Response rate: 
+-Overall response rate is 41.9%
+
+
+8. Weights:
+-Each person selected in the sample represents several peope who were not included in the sample and WGHT_PER is the basic weighting factor for analysis at the person level.
+-Bootstrap weights was also created for design-based variance estimation.
+-Estimates based on the survey data are also adjusted (by weighting) so that they are representative of the target population. 
+
+
+9. Data processing: 
+-Data are collected directly from survey respondents either through an electronic questionnaire or through computer assisted telephone interviewing. 
+-The information collected has been linked to the personal tax records of the respondents and all household members in order to obtain better quality data for income. However, respondents had the choice to object the linkage of their tax data.
+
+
+10. Cleaning, imputation, etc:
+-Automatic and manual edits took place at various stages during data processing at macro and micro levels: 
+    -Family relationships were checked. 
+    -A series of checks were done to ensure the consistency of survey data (e.g., comparison between age and birth date). 
+    -Flow edits for ensuring respondents followed the correct path and fix off-path situations. -Automatic error detection through the computer assisted telephone interviewing system edited the flow of the questionnaire and identified out of range values.
+    -If the interviewer was unable to correctly resolve the errors, the data was forwarded to head office for resolution. 
+    -Head office performed the same checks as the system and all interviewer comments were reviewed and taken into account.
+
+-Imputation
+    -Majority of the imputations were made using donour records selected through a score function. 
+    -Characteristics on each record with item or partial non response were compared with the characteristics on all donour records. The donour record with the highest score (i.e., the characteristics remeble the most between the donour and the recipient) was chosen to fill in the missing information of the non respondent. If more than one donour record had the highest score, one of them was randomly selected. 
+    -When donour imputation could not be used, mean imputation among a pool of donours was used.-Imputation took place in nine steps: 1. imputing personal income and family income; 2&3&4. imputing the formal volunteering variables in the master file; 5&6. imputing the informal volunteering variables in the master file; 7&8&9. imputing variables in the donation file and the solicitation methods in the master file.
+
+
+11. Sources of error:
+-Sampling error is possible as the data is based on a sample of people and the estimates based on a sample will vary.
+-Non-sampling error: 
+    -Coverage error: Over coverage and under coverage may still exist despite improvements have been seen with the new method. Also, households/people who do not have phones or phone services were excluded.
+    -Non-response error: It could occur at either of the two stages of this survey as well as at the household level or the individual level.
+ 
+
+12. Limitations, known biases, etc:
+-Households without telephones or phone services were excluded from the survey population. 
+
+
+13. Link to documentation and any additional sources used: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
 ```
 
 ## Rubric
